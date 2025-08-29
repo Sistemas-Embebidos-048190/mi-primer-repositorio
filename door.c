@@ -1,4 +1,15 @@
+#define SPEED_MAX_LOCK  0x10
+#define LOCK   0x02
+#define UNLOCK 0x01
 
+int doors_locking()
+{
 
+    unsigned short wheel_speed_sensor = 0xA;
+    unsigned char lock_n_unlock = UNLOCK;
 
-int door_open = 0;
+    if(SPEED_MAX_LOCK <=  wheel_speed_sensor)
+    {
+        lock_n_unlock = LOCK;
+    }
+}
