@@ -1,5 +1,6 @@
 // Función para transmitir la velocidad en un cluster
 #include <stdio.h>
+#include <stdint.h>
 
 void transmitir_velocidad_cluster(double velocidad) {
 	// Simulación de transmisión: imprimir el valor
